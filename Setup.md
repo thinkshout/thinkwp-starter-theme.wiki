@@ -1,7 +1,21 @@
 # Theme Setup
 
+## Install Dependencies
+Getting started you will need to install theme dependencies with npm. 
+
+1. Navigate to the theme directory in your project folder
+2. Run `npm i` to install packages
+
+## Initial Styles
+To get tailwind up an running you will need to compile its definitions.
+
+1. Navigate to the theme directory in your project folder
+2. Run `npm run tw.build` to build styles
+
 ## ACF Pro
-Add the ACF repo to `composer.json`
+Advanced Custom Fields is a very helpful plugin for WordPress that lets you edit metadata on posts.
+
+1. Add the ACF repo to `composer.json`
 ```
 "repositories": [
     ...
@@ -12,13 +26,13 @@ Add the ACF repo to `composer.json`
     ...
 ]
 ```
-Add the package to requirements:
+2. Add the package to requirements:
 ```
 "require": {
    ...
    "advanced-custom-fields/advanced-custom-fields-pro": "^5.9",
    ...
 }
-
 ```
+3. Run `composer update` to install.
 Building a flexible content system could benefit from this preview plugin: `"wpackagist-plugin/acf-flexible-content-preview":"1.0.6"`
