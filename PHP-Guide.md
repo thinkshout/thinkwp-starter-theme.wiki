@@ -20,6 +20,8 @@ public function name_of_method( $args ) {
 ```
 If you need to reference a function inside a twig template you can add it to [the timber context](https://timber.github.io/docs/guides/functions/) as well you can add values to the global timber context available to all twig templates, [see menu example](https://timber.github.io/docs/guides/menus/#setting-up-a-menu-globally).
 
+For complete documentation see our [Twig in WordPress doc](https://github.com/thinkshout/thinkwp-starter-theme/wiki/TWIG-In-WordPress).
+
 ### wp-template-file.php
 All template files live in the top level of the theme. The structure and naming follows WordPress's template hierarchy. Each file is used to setup individual contexts for and then render a Twig template file that contains template markup for the template. For more info see the [index.phg example](https://timber.github.io/docs/getting-started/theming/#the-index-page).
 
