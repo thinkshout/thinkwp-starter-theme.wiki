@@ -36,3 +36,6 @@ Advanced Custom Fields is a very helpful plugin for WordPress that lets you edit
 ```
 3. Run `composer update` to install.
 Building a flexible content system could benefit from this preview plugin: `"wpackagist-plugin/acf-flexible-content-preview":"1.0.6"`
+
+## Development
+To start developing for the the theme you can run the webpack compiler for Twig, Sass, and JS using `npm run start`. If you're just editing PHP you do not need to run the compiler.
