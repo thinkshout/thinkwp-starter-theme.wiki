@@ -16,8 +16,7 @@ To get tailwind up an running you will need to compile its definitions. In the [
 
 1. Navigate to the theme directory in your project folder
 2. Modify the relevant design json files.
-3. Run `npm run tokens` to generate token files for Tailwind to use and compile from.
-4. Run `npm run start` to compile styles and begin watching Sass & Twig files for changes.
+3. Run `npm run start` to generate token files for Tailwind to use and compile from, compile styles to css, and begin watching Sass & Twig files for changes.
 
 ## ACF Pro
 Advanced Custom Fields is a very helpful plugin for WordPress that lets you edit metadata on posts.
