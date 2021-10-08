@@ -9,7 +9,7 @@ Getting started you will need to install theme dependencies with [nvm](https://g
 ```php
 new Timber_Acf_Wp_Blocks(); // Register blocks in views/blocks with ACF.
 ```
-4. Run `nvm use` to ensure you're using the correct version [Node](https://nodejs.org/en/).
+4. Run `nvm use` to ensure you're using the correct version [Node](https://nodejs.org/en/) (you might have to run `nvm install 15.10` to get this to run).
 5. Run `npm i` to install packages front-end dependencies.
 
 ## Design System Setup
