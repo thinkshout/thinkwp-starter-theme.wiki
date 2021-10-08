@@ -1,4 +1,4 @@
-Welcome to the starter-theme wiki!
+Welcome to the Starter Theme wiki!
 
 ## Resources
 - Getting started with a project? Read the [Setup Guide](https://github.com/thinkshout/thinkwp-starter-theme/wiki/Setup).
