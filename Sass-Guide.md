@@ -22,4 +22,23 @@ This directory contains page level styles that aren't handled for by component t
 ### Components
 This directory is similar to the Pages directory in that it's meant for edge case overrides, fine grain tweaks, or tailwind definition grouping for individual components. Adding a file with the component-name and using [bem](http://getbem.com/introduction/) syntax you can include those rules.
 
+## Dev Guide & Setup
+All files in this directory have access to Tailwind's tooling and definitions via the `@apply` [syntax](https://tailwindcss.com/docs/functions-and-directives#apply). As well you can include token definitions via the generated variables in the Global directory. Some theme level definitions will be required as the project is getting setup.
 
+### Typography
+In the `sass/theme/config/_07.typography.scss` file you can define classes for each type of html template tag. Some basic definitions have been provided mostly via `@apply`ing generated tailwind rules i.e.
+```sass
+body {
+  @apply font-sans;
+}
+
+.h1,
+.h2 {
+  @apply font-serif;
+}
+```
+
+These definitions will want to get enhanced and built out according to the project but will jump start the work.
+
+### Button Styles
+Similar to typography in the `sass/theme/config/_05.buttons.scss` file you can define global styles for buttons on the site. Again, some basic definitions have been provided mostly via `@apply`ing generated tailwind rules. However, buttons in particualar will need to be built out according to the project designs. 
