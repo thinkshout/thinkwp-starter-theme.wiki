@@ -1,5 +1,5 @@
 # Using Sass
-Overall you'll most likely be writing far fewer lines of Sass thanks to the [Tailwind tooling](https://github.com/thinkshout/thinkwp-starter-theme/wiki/Tailwind-Guide) of the theme. However, sass files are here to act as a supplement to Tailwind styles in places like typography classes, component specific tweaks, button styles, etc. See below for the b-b-b-breakdown.
+Overall you'll most likely be writing far fewer lines of Scss thanks to the [Tailwind tooling](https://github.com/thinkshout/thinkwp-starter-theme/wiki/Tailwind-Guide) of the theme. However, scss files are here to act as a supplement to Tailwind styles in places like typography classes, component specific tweaks, button styles, etc. See below for the b-b-b-breakdown.
 
 ## Sass Folder Structure
 The sass folder is initially structured into 4 directories:
@@ -8,7 +8,7 @@ The sass folder is initially structured into 4 directories:
 - [Pages](https://github.com/thinkshout/thinkwp-starter-theme/tree/main/sass/pages)
 - [Components](https://github.com/thinkshout/thinkwp-starter-theme/tree/main/sass/components)
 
-Each directory houses sass files that have access to [token definitions](https://github.com/thinkshout/thinkwp-starter-theme/wiki/Setup#design-system-setup), tailwind utilities, mixins, functions, and variable definitions.
+Each directory houses scss files that have access to [token definitions](https://github.com/thinkshout/thinkwp-starter-theme/wiki/Setup#design-system-setup), tailwind utilities, mixins, functions, and variable definitions.
 
 ### Global
 This directory is the landing zone for generated variable definition files and should generally be left unedited. The two files here will provide both a map of all tokens as well as individual variables for each. Changes to either of these files will be overwritten but the `npm run start` command.
@@ -27,7 +27,7 @@ All files in this directory have access to Tailwind's tooling and definitions vi
 
 ### Typography
 In the `sass/theme/config/_07.typography.scss` file you can define classes for each type of html template tag. Some basic definitions have been provided mostly via `@apply`ing generated tailwind rules i.e.
-```sass
+```scss
 body {
   @apply font-sans;
 }
