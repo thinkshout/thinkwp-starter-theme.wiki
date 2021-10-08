@@ -1,7 +1,7 @@
 # Theme Setup
 
 ## Install Dependencies
-Getting started you will need to install theme dependencies with [npm](https://docs.npmjs.com/) and [composer](https://getcomposer.org/). 
+Getting started you will need to install theme dependencies with [nvm](https://github.com/nvm-sh/nvm#installing-and-updating), [npm](https://docs.npmjs.com/), and [composer](https://getcomposer.org/).
 
 1. Navigate to the theme directory in your project folder.
 2. Run `composer require timber/timber` to install Timber in the site, if prompted use the existing `composer.json` file in the project root directory. For more information on using Twig in WordPress see our [wiki article](https://github.com/thinkshout/thinkwp-starter-theme/wiki/TWIG-In-WordPress)
@@ -9,7 +9,8 @@ Getting started you will need to install theme dependencies with [npm](https://d
 ```php
 new Timber_Acf_Wp_Blocks(); // Register blocks in views/blocks with ACF.
 ```
-4. Run `npm i` to install packages front-end dependencies.
+4. Run `nvm use` to ensure you're using the correct version [Node](https://nodejs.org/en/).
+5. Run `npm i` to install packages front-end dependencies.
 
 ## Design System Setup
 This theme has tailwindcss baked in. Tailwind will let you centralize your styling to the componet Twig file with very little supporting scss.
