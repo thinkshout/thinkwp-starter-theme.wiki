@@ -1,10 +1,15 @@
 # Theme Setup
 
 ## Install Dependencies
-Getting started you will need to install theme dependencies with npm. 
+Getting started you will need to install theme dependencies with [npm](https://docs.npmjs.com/) and [composer](https://getcomposer.org/). 
 
-1. Navigate to the theme directory in your project folder
-2. Run `npm i` to install packages
+1. Navigate to the theme directory in your project folder.
+2. Run `composer require timber/timber` to install Timber in the site, if prompted use the existing `composer.json` file in the project root directory. For more information on using Twig in WordPress see our [wiki article](https://github.com/thinkshout/thinkwp-starter-theme/wiki/TWIG-In-WordPress)
+3. If using custom Gutenberg blocks with ACF run `composer require palmiak/timber-acf-wp-blocks` and add the following line to the constructor of the theme class in [class-theme.php](https://github.com/thinkshout/thinkwp-starter-theme/blob/main/lib/class-theme.php).
+```php
+new Timber_Acf_Wp_Blocks(); // Register blocks in views/blocks with ACF.
+```
+4. Run `npm i` to install packages front-end dependencies.
 
 ## Design System Setup
 To get tailwind up an running you will need to compile its definitions. In the [tokens directory](https://github.com/thinkshout/thinkwp-starter-theme/tree/main/tokens) you'll find JSON files that contain definitions for [spacing](https://github.com/thinkshout/thinkwp-starter-theme/blob/main/tokens/spacer.tokens.json), [color palette](https://github.com/thinkshout/thinkwp-starter-theme/blob/main/tokens/color.tokens.json), [typography](https://github.com/thinkshout/thinkwp-starter-theme/blob/main/tokens/typography.tokens.json), and other global styles.
