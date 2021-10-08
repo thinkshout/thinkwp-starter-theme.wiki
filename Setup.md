@@ -20,8 +20,19 @@ Advanced Custom Fields is a very helpful plugin for WordPress that lets you edit
 "repositories": [
     ...
     {
-      "type": "composer",
-      "url": "https://pivvenit.github.io/acf-composer-bridge/composer/v3/wordpress-plugin/"
+      "type": "package",
+      "package": {
+        "name": "junaidbhura/advanced-custom-fields-pro",
+        "version": "<version-number>",
+        "type": "wordpress-plugin",
+        "dist": {
+          "type": "zip",
+          "url": "https://www.advancedcustomfields.com"
+        },
+        "require": {
+            "junaidbhura/composer-wp-pro-plugins": "*"
+        }
+      }
     }
     ...
 ]
@@ -30,12 +41,16 @@ Advanced Custom Fields is a very helpful plugin for WordPress that lets you edit
 ```
 "require": {
    ...
-   "advanced-custom-fields/advanced-custom-fields-pro": "^5.9",
+   "junaidbhura/advanced-custom-fields-pro": "<version-number>",,
    ...
 }
 ```
-3. Run `composer update` to install.
-Building a flexible content system could benefit from this preview plugin: `"wpackagist-plugin/acf-flexible-content-preview":"1.0.6"`
+3. Replace `<version-number>` with the correct version of ACF.
+4. Run `composer update` to install.
+
+### ACF Notes
+- Building a flexible content system could benefit from this preview plugin: `"wpackagist-plugin/acf-flexible-content-preview":"1.0.6"`
+- Flexible content systems play very well with Twig templates and the theme has a [skeletal component](https://github.com/thinkshout/thinkwp-starter-theme/blob/main/views/components/flexible-content.twig) to jump start implementation. This component uses the layout_name property from the ACF flexible content field to pull in a twig component with relevant template markup.
 
 ## Development
 To start developing for the the theme you can run the webpack compiler for Twig, Sass, and JS using `npm run start`. If you're just editing PHP you do not need to run the compiler.
