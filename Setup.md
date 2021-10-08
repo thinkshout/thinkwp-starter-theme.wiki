@@ -6,11 +6,13 @@ Getting started you will need to install theme dependencies with npm.
 1. Navigate to the theme directory in your project folder
 2. Run `npm i` to install packages
 
-## Initial Styles
-To get tailwind up an running you will need to compile its definitions.
+## Design System Setup
+To get tailwind up an running you will need to compile its definitions. In the [tokens directory](https://github.com/thinkshout/thinkwp-starter-theme/tree/main/tokens) you'll find JSON files that contain definitions for [spacing](https://github.com/thinkshout/thinkwp-starter-theme/blob/main/tokens/spacer.tokens.json), [color palette](https://github.com/thinkshout/thinkwp-starter-theme/blob/main/tokens/color.tokens.json), [typography](https://github.com/thinkshout/thinkwp-starter-theme/blob/main/tokens/typography.tokens.json), and other global styles.
 
 1. Navigate to the theme directory in your project folder
-2. Run `npm run tw.build` to build styles
+2. Modify the relevant design json files.
+3. Run `npm run tokens` to generate token files for Tailwind to use and compile from.
+4. Run `npm run start` to compile styles and begin watching Sass & Twig files for changes.
 
 ## ACF Pro
 Advanced Custom Fields is a very helpful plugin for WordPress that lets you edit metadata on posts.
