@@ -12,6 +12,8 @@ new Timber_Acf_Wp_Blocks(); // Register blocks in views/blocks with ACF.
 4. Run `npm i` to install packages front-end dependencies.
 
 ## Design System Setup
+This theme has tailwindcss baked in. Tailwind will let you centralize your styling to the componet Twig file with very little supporting scss.
+
 To get tailwind up an running you will need to compile its definitions. In the [tokens directory](https://github.com/thinkshout/thinkwp-starter-theme/tree/main/tokens) you'll find JSON files that contain definitions for [spacing](https://github.com/thinkshout/thinkwp-starter-theme/blob/main/tokens/spacer.tokens.json), [color palette](https://github.com/thinkshout/thinkwp-starter-theme/blob/main/tokens/color.tokens.json), [typography](https://github.com/thinkshout/thinkwp-starter-theme/blob/main/tokens/typography.tokens.json), and other global styles.
 
 1. Navigate to the theme directory in your project folder
