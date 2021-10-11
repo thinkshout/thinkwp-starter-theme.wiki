@@ -45,4 +45,4 @@ body {
 These definitions will want to get enhanced and built out according to the project but will jump start the work.
 
 ### Button Styles
-Similar to typography in the `sass/theme/config/_05.buttons.scss` file you can define global styles for buttons on the site. Again, some basic definitions have been provided mostly via `@apply`ing generated tailwind rules. However, buttons in particualar will need to be built out according to the project designs. 
+Similar to typography in the `sass/theme/buttons.scss` file you can define global styles for buttons on the site. Again, some basic definitions have been provided mostly via `@apply`ing generated tailwind rules. However, buttons in particualar will need to be built out according to the project designs. 
