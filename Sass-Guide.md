@@ -30,7 +30,7 @@ This directory is similar to the Pages directory in that it's meant for edge cas
 All files in this directory have access to Tailwind's tooling and definitions via the `@apply` [syntax](https://tailwindcss.com/docs/functions-and-directives#apply). As well you can include token definitions via the generated variables in the Global directory. Some theme level definitions will be required as the project is getting setup.
 
 ### Typography
-In the `sass/theme/config/_07.typography.scss` file you can define classes for each type of html template tag. Some basic definitions have been provided mostly via `@apply`ing generated tailwind rules i.e.
+In the `sass/theme/typography.scss` file you can define classes for each type of html template tag. Some basic definitions have been provided mostly via `@apply`ing generated tailwind rules i.e.
 ```scss
 body {
   @apply font-sans;
