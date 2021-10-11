@@ -4,6 +4,7 @@ Overall you'll most likely be writing far fewer lines of Scss thanks to the [Tai
 ## Sass Folder Structure
 The sass folder is initially structured into 4 directories:
 - [Global](https://github.com/thinkshout/thinkwp-starter-theme/tree/main/sass/global)
+- [Config](https://github.com/thinkshout/thinkwp-starter-theme/tree/main/sass/config)
 - [Theme](https://github.com/thinkshout/thinkwp-starter-theme/tree/main/sass/theme)
 - [Pages](https://github.com/thinkshout/thinkwp-starter-theme/tree/main/sass/pages)
 - [Components](https://github.com/thinkshout/thinkwp-starter-theme/tree/main/sass/components)
@@ -13,8 +14,11 @@ Each directory houses scss files that have access to [token definitions](https:/
 ### Global
 This directory is the landing zone for generated variable definition files and should generally be left unedited. The two files here will provide both a map of all tokens as well as individual variables for each. Changes to either of these files will be overwritten but the `npm run start` command.
 
+### Config
+This directory contains resets, function definitions, and mixins.
+
 ### Theme
-This directory contains the [config directory](https://github.com/thinkshout/thinkwp-starter-theme/tree/main/sass/theme/config) and the [theme.scss](https://github.com/thinkshout/thinkwp-starter-theme/blob/main/sass/theme/theme.scss) file. The config directory houses ordered individual sass files that make up global class, function, and mixin definitions.
+This directory contains theme primitives such as buttons and typography.
 
 ### Pages
 This directory contains page level styles that aren't handled for by component tailwind classes. If you need to override a given page hero or another page section, add a file with the corresponding page-title to this directory and include those rules.
