@@ -56,7 +56,7 @@ After adding custom post types to the theme you'll want to create a single-{post
 
 #### Gutenberg Blocks
 
-Adding custom Gutenberg blocks happens via the [Timber Acf WP Blocks composer package](https://github.com/palmiak/timber-acf-wp-blocks). To add a Gutenberg block simply add a twig template file in the `views/blocks` directory with something like the following structure:
+Adding custom Gutenberg blocks happens via the [Timber Acf WP Blocks composer package](https://github.com/palmiak/timber-acf-wp-blocks). To add a Gutenberg block simply add a twig template file in the `views/components/gutenberg-blocks` directory with something like the following structure:
 
 ```twig
 {#
