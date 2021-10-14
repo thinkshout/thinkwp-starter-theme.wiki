@@ -1,7 +1,7 @@
 # Using CSS
 Overall you'll most likely be writing far fewer lines of CSS thanks to the [Tailwind tooling](https://github.com/thinkshout/thinkwp-starter-theme/wiki/Tailwind-Guide) of the theme. However, CSS files are here to act as a supplement to Tailwind styles in places like typography classes, component specific tweaks, button styles, etc. See below for the b-b-b-breakdown.
 
-## Sass Folder Structure
+## CSS Folder Structure
 The sass folder is initially structured into 4 directories:
 - [Global](https://github.com/thinkshout/thinkwp-starter-theme/tree/main/assets/css/global)
 - [Config](https://github.com/thinkshout/thinkwp-starter-theme/tree/main/assets/css/config)
