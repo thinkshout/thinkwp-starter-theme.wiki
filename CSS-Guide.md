@@ -1,21 +1,21 @@
-# Using Sass
-Overall you'll most likely be writing far fewer lines of Scss thanks to the [Tailwind tooling](https://github.com/thinkshout/thinkwp-starter-theme/wiki/Tailwind-Guide) of the theme. However, scss files are here to act as a supplement to Tailwind styles in places like typography classes, component specific tweaks, button styles, etc. See below for the b-b-b-breakdown.
+# Using CSS
+Overall you'll most likely be writing far fewer lines of CSS thanks to the [Tailwind tooling](https://github.com/thinkshout/thinkwp-starter-theme/wiki/Tailwind-Guide) of the theme. However, CSS files are here to act as a supplement to Tailwind styles in places like typography classes, component specific tweaks, button styles, etc. See below for the b-b-b-breakdown.
 
 ## Sass Folder Structure
 The sass folder is initially structured into 4 directories:
-- [Global](https://github.com/thinkshout/thinkwp-starter-theme/tree/main/sass/global)
-- [Config](https://github.com/thinkshout/thinkwp-starter-theme/tree/main/sass/config)
-- [Theme](https://github.com/thinkshout/thinkwp-starter-theme/tree/main/sass/theme)
-- [Pages](https://github.com/thinkshout/thinkwp-starter-theme/tree/main/sass/pages)
-- [Components](https://github.com/thinkshout/thinkwp-starter-theme/tree/main/sass/components)
+- [Global](https://github.com/thinkshout/thinkwp-starter-theme/tree/main/assets/css/global)
+- [Config](https://github.com/thinkshout/thinkwp-starter-theme/tree/main/assets/css/config)
+- [Theme](https://github.com/thinkshout/thinkwp-starter-theme/tree/main/assets/css/theme)
+- [Pages](https://github.com/thinkshout/thinkwp-starter-theme/tree/main/assets/css/pages)
+- [Components](https://github.com/thinkshout/thinkwp-starter-theme/tree/main/assets/css/components)
 
-Each directory houses scss files that have access to [token definitions](https://github.com/thinkshout/thinkwp-starter-theme/wiki/Setup#design-system-setup), tailwind utilities, mixins, functions, and variable definitions.
+Each directory houses CSS files that have access to [token definitions](https://github.com/thinkshout/thinkwp-starter-theme/wiki/Setup#design-system-setup), tailwind utilities, and variable definitions.
 
 ### Global
 This directory is the landing zone for generated variable definition files and should generally be left unedited. The two files here will provide both a map of all tokens as well as individual variables for each. Changes to either of these files will be overwritten but the `npm run start` command.
 
 ### Config
-This directory contains resets, function definitions, and mixins.
+This directory contains resets, tailwind imports, and utility classes.
 
 ### Theme
 This directory contains theme primitives such as buttons and typography.
@@ -30,8 +30,8 @@ This directory is similar to the Pages directory in that it's meant for edge cas
 All files in this directory have access to Tailwind's tooling and definitions via the `@apply` [syntax](https://tailwindcss.com/docs/functions-and-directives#apply). As well you can include token definitions via the generated variables in the Global directory. Some theme level definitions will be required as the project is getting setup.
 
 ### Typography
-In the `sass/theme/typography.scss` file you can define classes for each type of html template tag. Some basic definitions have been provided mostly via `@apply`ing generated tailwind rules i.e.
-```scss
+In the `css/theme/typography.scss` file you can define classes for each type of html template tag. Some basic definitions have been provided mostly via `@apply`ing generated tailwind rules i.e.
+```css
 body {
   @apply font-sans;
 }
@@ -45,4 +45,4 @@ body {
 These definitions will want to get enhanced and built out according to the project but will jump start the work.
 
 ### Button Styles
-Similar to typography in the `sass/theme/buttons.scss` file you can define global styles for buttons on the site. Again, some basic definitions have been provided mostly via `@apply`ing generated tailwind rules. However, buttons in particualar will need to be built out according to the project designs. 
+Similar to typography in the `css/theme/buttons.scss` file you can define global styles for buttons on the site. Again, some basic definitions have been provided mostly via `@apply`ing generated tailwind rules. However, buttons in particualar will need to be built out according to the project designs. 
