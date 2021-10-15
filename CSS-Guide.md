@@ -130,4 +130,7 @@ CSS
 Use a class instead. If styles need to be repeated, try adding a new utility, or using a reusable twig template.
 
 ## What about Extends? 
-There are no extends.  
+There are no extends.
+
+## Editor Integrations
+- [VSCode](https://marketplace.visualstudio.com/items?itemName=csstools.postcss)
