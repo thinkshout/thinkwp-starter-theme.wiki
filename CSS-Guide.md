@@ -112,7 +112,7 @@ CSS:
 ```css
 .field-name {
   &.field-child {
-    color: $magenta;
+    color: var(--magenta);
   }
 }
 ```
