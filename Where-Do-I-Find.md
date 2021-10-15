@@ -3,23 +3,27 @@ In a WordPress project, go from the project root to `web/wp-content/themes/custo
 ## [CSS](https://github.com/thinkshout/thinkwp-starter-theme/tree/main/assets/css)
 _assets > css_
 
-This file structure is similar to atomic design. Base holds the foundation 🌱 , Primitives define our more complex design system pieces 🌷 , Components are reusable combinations made of base utilities and primitives with maybe a few custom adjustments 💐. 
+This file structure is similar to atomic design. Base holds the foundation 🌱 , Common define our more complex design system pieces 🌷 , Components are reusable combinations made of base utilities and primitives with maybe a few custom adjustments 💐, and pages are collections of components, common, and base styles. 
 
-Using utilities and primitives means the amount of custom code needed for components and pages will be a lot less. 
+Using utilities and commons means the amount of custom code needed for components and pages will be a lot less. 
 
 **Recommendation:** Add tailwind and utility class styles in the twig template to make the markup readable, and the CSS directory clean. See [how that works in the style guide template](https://github.com/thinkshout/thinkwp-starter-theme/blob/dace40dbfd83e8a4bb6627e0994793bbaffd802d/views/pages/page-style-guide.twig#L141).  
 
-### 🪵 global
-Generated CSS custom properties (variables). Style Dictionary turns our JSON into custom properties. This file gets overwritten, so don't alter it.
+### 🪵 base
+Generated CSS custom properties (variables). Style Dictionary turns our JSON into custom properties. This file gets overwritten, so don't alter it. As well, there are:
+- html overrides (base.css)
+- utility class definitions (utilities.css)
 
-### :seedling: config 
-Config defines utilities for the site. 
 
-Config includes:
-- html overrides
-- custom utilities for your project
+### :seedling: common 
+Common defines atomic level elements for the site (buttons, typography, design elements, etc.), things that the components and pages have in common.
 
-Custom utilities might include a custom layout style, or component spacing that will be reused on the site, and involves combining a few base styles into one across break points. 
+Common includes:
+- button-links.css
+- design-elements.css
+- typography.css
+
+Design elements might include a custom layout style, or component spacing that will be reused on the site, and involves combining a few base styles into one across break points. 
 
 For example, you could add custom card padding that combines utility classes to create a consistent styles across breakpoints.
 This applies padding `sm`, and at the `md` breakpoint applies medium padding.
