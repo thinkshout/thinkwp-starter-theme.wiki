@@ -108,23 +108,23 @@ CSS: defined and applied with custom css media queries
 ```
 
 ### Nesting styles
-```
-SCSS
+SCSS:
+```scss
 .field-name {
-  .field-child {
+  &.field-child {
     color: $magenta;
   }
 }
 ```
-
-```
-CSS
+CSS:
+```css
 .field-name {
-  .field-child {
+  &.field-child {
     color: $magenta;
   }
 }
 ```
+For more detail see the [postcss-nested plugin](https://github.com/postcss/postcss-nested) docs
 
 ## What about Mixins?
 Use a class instead. If styles need to be repeated, try adding a new utility, or using a reusable twig template.
