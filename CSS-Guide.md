@@ -52,12 +52,12 @@ Syntax is slightly different from SCSS to CSS.
 
 ### Variables
 #### Defining variables
-```
+```scss
 SCSS
 $blue: #0000FF;
 ```
 
-```
+```css
 CSS
 
 :root {
@@ -66,19 +66,19 @@ CSS
 ```
 
 #### Using variables
-```
+```scss
 SCSS
 color: $blue;
 ```
 
-```
+```css
 CSS
 color: var(--blue);
 ```
 
 ## Media Queries
 
-```
+```scss
 SCSS: defined and applied with a mixin
 
 @mixin mq($screen) {
@@ -97,7 +97,7 @@ SCSS: defined and applied with a mixin
 ```
 
 
-```
+```css
 CSS: defined and applied with custom css media queries
 
 @custom-media --bp-md (min-width: 769px);
@@ -124,7 +124,7 @@ CSS:
   }
 }
 ```
-For more detail see the [postcss-nested plugin](https://github.com/postcss/postcss-nested) docs
+For more detail see the [postcss-nested plugin](https://github.com/postcss/postcss-nested) docs.
 
 ## What about Mixins?
 Use a class instead. If styles need to be repeated, try adding a new utility, or using a reusable twig template.
