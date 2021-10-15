@@ -128,7 +128,7 @@ For more detail on nesting in particular see the [postcss-nested plugin docs](ht
 Use a class instead. If styles need to be repeated, try adding a new utility, or using a reusable twig template.
 
 ### What about Extends? 
-There are no extends.
+There are no extends. However, `@apply` is here in a pinch.
 
 ## Editor Integrations
 - [VSCode](https://marketplace.visualstudio.com/items?itemName=csstools.postcss)
