@@ -9,17 +9,17 @@ Getting started you will need to install theme dependencies with [nvm](https://g
 ```php
 new Timber_Acf_Wp_Blocks(); // Register blocks in views/blocks with ACF.
 ```
-4. Run `nvm use` to ensure you're using the correct version [Node](https://nodejs.org/en/) (you might have to run `nvm install 15.10` to get this to run).
-5. Run `npm i` to install packages front-end dependencies.
+4. Run `nvm use` to ensure you're using the correct version [Node](https://nodejs.org/en/) (you might have to run `nvm install 16` to get this to run).
+5. Run `npm i` to install packages front-end dependencies and compile the initial set of tokens.
 
 ## Design System Setup
-This theme has tailwindcss baked in. Tailwind will let you centralize your styling to the componet Twig file with very little supporting scss.
+This theme has tailwindcss baked in. Tailwind will let you centralize your styling to the component Twig file with very little supporting css.
 
 To get tailwind up an running you will need to compile its definitions. In the [tokens directory](https://github.com/thinkshout/thinkwp-starter-theme/tree/main/tokens) you'll find JSON files that contain definitions for [spacing](https://github.com/thinkshout/thinkwp-starter-theme/blob/main/tokens/spacer.tokens.json), [color palette](https://github.com/thinkshout/thinkwp-starter-theme/blob/main/tokens/color.tokens.json), [typography](https://github.com/thinkshout/thinkwp-starter-theme/blob/main/tokens/typography.tokens.json), and other global styles.
 
 1. Navigate to the theme directory in your project folder
-2. Modify the relevant design json files.
-3. Run `npm run start` to generate token files for Tailwind to use and compile from via [webpack](https://webpack.js.org/), compile styles to css, and begin watching Sass & Twig files for changes.
+2. Modify the relevant design json files in `tokens/src`.
+3. Run `npm run format.tokens"` to generate token files for Tailwind to use and compile from via [webpack](https://webpack.js.org/), compile styles to css, and begin watching CSS & Twig files for changes.
 
 ## ACF Pro
 Advanced Custom Fields is a very helpful plugin for WordPress that lets you edit metadata on posts.
