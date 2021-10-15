@@ -9,7 +9,7 @@ Using utilities and primitives means the amount of custom code needed for compon
 
 **Recommendation:** Add tailwind and utility class styles in the twig template to make the markup readable, and the CSS directory clean. See [how that works in the style guide template](https://github.com/thinkshout/thinkwp-starter-theme/blob/dace40dbfd83e8a4bb6627e0994793bbaffd802d/views/pages/page-style-guide.twig#L141).  
 
-### 🌐 global
+### 🪵 global
 Generated CSS custom properties (variables). Style Dictionary turns our JSON into custom properties. This file gets overwritten, so don't alter it.
 
 ### :seedling: config 
