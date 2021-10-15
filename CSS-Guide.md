@@ -45,7 +45,7 @@ body {
 These definitions will want to get enhanced and built out according to the project but will jump start the work.
 
 ### Button Styles
-Similar to typography in the `css/primitives/buttons.css` file you can define global styles for buttons on the site. Again, some basic definitions have been provided mostly via `@apply`ing generated tailwind rules. However, buttons in particualar will need to be built out according to the project designs.
+Similar to typography in the `css/common/buttons.css` file you can define global styles for buttons on the site. Again, some basic definitions have been provided mostly via `@apply`ing generated tailwind rules. However, buttons in particular will need to be built out according to the project designs.
 
 ## No SCSS No Problem!
 We're using the [PostCSS](https://github.com/postcss/postcss) engine to power up basic CSS. The syntax is slightly different from SCSS to CSS.
