@@ -48,39 +48,34 @@ These definitions will want to get enhanced and built out according to the proje
 Similar to typography in the `css/theme/buttons.scss` file you can define global styles for buttons on the site. Again, some basic definitions have been provided mostly via `@apply`ing generated tailwind rules. However, buttons in particualar will need to be built out according to the project designs.
 
 ## No SCSS No Problem!
-Syntax is slightly different from SCSS to CSS. 
+We're using the [PostCSS](https://github.com/postcss/postcss) engine to power up basic CSS. The syntax is slightly different from SCSS to CSS.
 
 ### Variables
 #### Defining variables
+SCSS:
 ```scss
-SCSS
 $blue: #0000FF;
 ```
-
+CSS:
 ```css
-CSS
-
 :root {
    --blue: #0000FF;
 }
 ```
 
 #### Using variables
+SCSS:
 ```scss
-SCSS
 color: $blue;
 ```
-
+CSS:
 ```css
-CSS
 color: var(--blue);
 ```
 
 ## Media Queries
-
-```scss
 SCSS: defined and applied with a mixin
-
+```scss
 @mixin mq($screen) {
   @if ($screen == "md") {
     @media (min-width: 769px) {
@@ -95,11 +90,8 @@ SCSS: defined and applied with a mixin
   color: $blue;
 }
 ```
-
-
-```css
 CSS: defined and applied with custom css media queries
-
+```css
 @custom-media --bp-md (min-width: 769px);
 
 @media (--bp-md) {
@@ -124,7 +116,7 @@ CSS:
   }
 }
 ```
-For more detail see the [postcss-nested plugin](https://github.com/postcss/postcss-nested) docs.
+For more detail on nesting in particular see the [postcss-nested plugin docs](https://github.com/postcss/postcss-nested).
 
 ## What about Mixins?
 Use a class instead. If styles need to be repeated, try adding a new utility, or using a reusable twig template.
