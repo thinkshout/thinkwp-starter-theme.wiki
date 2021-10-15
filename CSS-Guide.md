@@ -124,10 +124,10 @@ CSS:
 ```
 For more detail on nesting in particular see the [postcss-nested plugin docs](https://github.com/postcss/postcss-nested).
 
-## What about Mixins?
+### What about Mixins?
 Use a class instead. If styles need to be repeated, try adding a new utility, or using a reusable twig template.
 
-## What about Extends? 
+### What about Extends? 
 There are no extends.
 
 ## Editor Integrations
