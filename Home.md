@@ -10,4 +10,4 @@ There are a few things you need to know to get the most out of this theme:
 - ✨ [Intro to Tokens](https://github.com/thinkshout/thinkwp-starter-theme/wiki/Tokens)
 - 🔧 Wondering about WordPress's integration with Twig? Read the [PHP development guide](https://github.com/thinkshout/thinkwp-starter-theme/wiki/PHP-Guide).
 - 🌱 Want even more detail on Twig w/ WordPress? Read the [Twig in WordPress doc](https://github.com/thinkshout/thinkwp-starter-theme/wiki/TWIG-In-WordPress).
-- 🤔 [Where do I find...](https://github.com/thinkshout/thinkwp-starter-theme/wiki/Development-Strategy)
+- 🤔 [Where do I find...](https://github.com/thinkshout/thinkwp-starter-theme/wiki/Where-Do-I-Find)
