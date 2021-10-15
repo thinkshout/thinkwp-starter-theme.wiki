@@ -3,7 +3,6 @@ Overall you'll most likely be writing far fewer lines of CSS thanks to the [Tail
 
 ## CSS Folder Structure
 The sass folder is initially structured into 4 directories:
-- [Global](https://github.com/thinkshout/thinkwp-starter-theme/tree/main/assets/css/global)
 - [Base](https://github.com/thinkshout/thinkwp-starter-theme/tree/main/assets/css/base)
 - [Common](https://github.com/thinkshout/thinkwp-starter-theme/tree/main/assets/css/common)
 - [Components](https://github.com/thinkshout/thinkwp-starter-theme/tree/main/assets/css/components)
@@ -11,11 +10,8 @@ The sass folder is initially structured into 4 directories:
 
 Each directory houses CSS files that have access to [token definitions](https://github.com/thinkshout/thinkwp-starter-theme/wiki/Setup#design-system-setup), tailwind utilities, and variable definitions.
 
-### Global
-This directory is the landing zone for generated variable definition files and should generally be left unedited. The two files here will provide both a map of all tokens as well as individual variables for each. Changes to either of these files will be overwritten but the `npm run start` command.
-
 ### Base
-This directory contains resets, tailwind imports, and utility classes.
+This directory contains resets, tailwind imports, and utility classes. As well, this directory is the landing zone for generated variable definition files. The `_generated-variables.css` file here will provide CSS variables for each token. Changes to this file will be overwritten but the `npm run format.tokens` command.
 
 ### Common
 This directory contains theme primitives such as buttons and typography.
