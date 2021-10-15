@@ -9,13 +9,13 @@ Using utilities and commons means the amount of custom code needed for component
 
 **Recommendation:** Add tailwind and utility class styles in the twig template to make the markup readable, and the CSS directory clean. See [how that works in the style guide template](https://github.com/thinkshout/thinkwp-starter-theme/blob/dace40dbfd83e8a4bb6627e0994793bbaffd802d/views/pages/page-style-guide.twig#L141).  
 
-### 🪵 base
+### :seedling: base
 Generated CSS custom properties (variables). Style Dictionary turns our JSON into custom properties. This file gets overwritten, so don't alter it. As well, there are:
 - html overrides (base.css)
 - utility class definitions (utilities.css)
 
 
-### :seedling: common 
+### 🌷 common 
 Common defines atomic level elements for the site (buttons, typography, design elements, etc.), things that the components and pages have in common.
 
 Common includes:
@@ -28,22 +28,14 @@ Design elements might include a custom layout style, or component spacing that w
 For example, you could add custom card padding that combines utility classes to create a consistent styles across breakpoints.
 This applies padding `sm`, and at the `md` breakpoint applies medium padding.
   
-```
+```css
 .p-card {
   @apply p-sm md:p-md;
 }
 ```
 
-### :tulip: theme
-Primitives are micro-components. They are used throughout the site to build other components, and are made up of 2 or more utilities and tokens. 
-
-They include:
-- Buttons and links
-- Design elements
-- And typography
-
 Here's a sample of what it could look like to define a typographic style. `@apply` is used to use tailwind classes.
-```
+```css
 .h2 {
   @apply font-semibold;
   font-size: var(--font-size-3xl);
