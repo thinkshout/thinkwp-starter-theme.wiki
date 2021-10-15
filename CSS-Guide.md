@@ -95,7 +95,7 @@ CSS: defined and applied with custom css media queries
 @custom-media --bp-md (min-width: 769px);
 
 @media (--bp-md) {
-  color: $blue;
+  color: var(--blue);
 }
 ```
 
