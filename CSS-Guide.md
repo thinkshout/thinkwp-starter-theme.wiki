@@ -103,16 +103,22 @@ CSS: defined and applied with custom css media queries
 SCSS:
 ```scss
 .field-name {
-  &.field-child {
+  .field-child {
     color: $magenta;
+  }
+  &.field-modifier {
+    color: $blue;
   }
 }
 ```
 CSS:
 ```css
 .field-name {
-  &.field-child {
+  .field-child {
     color: var(--magenta);
+  }
+  &.field-modifier {
+    color: var(--blue);
   }
 }
 ```
