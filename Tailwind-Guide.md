@@ -28,4 +28,4 @@ The style guide page was created almost entirely with tailwind and primitive cla
 ## [Explore Tailwind docs](https://tailwindcss.com/docs/margin)
 
 ## Editor Integrations
-- VSCode https://marketplace.visualstudio.com/items?itemName=bradlc.vscode-tailwindcss
+- [VSCode](https://marketplace.visualstudio.com/items?itemName=bradlc.vscode-tailwindcss)
