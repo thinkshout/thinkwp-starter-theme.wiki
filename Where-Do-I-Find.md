@@ -1,6 +1,6 @@
 In a WordPress project, go from the project root to `web/wp-content/themes/custom/[your theme name]. Within your custom theme, you'll find:
 
-## [CSS](https://github.com/thinkshout/ts_motif/tree/develop/assets/css)
+## [CSS](https://github.com/thinkshout/thinkwp-starter-theme/tree/main/assets/css)
 _assets > css_
 
 This file structure is similar to atomic design. Base holds the foundation 🌱 , Primitives define our more complex design system pieces 🌷 , Components are reusable combinations made of base utilities and primitives with maybe a few custom adjustments 💐. 
@@ -64,7 +64,7 @@ Components are more complex design system elements, like a card or modal. They a
 ### :deciduous_tree: pages
 Page styles. 
 
-## [JS](https://github.com/thinkshout/ts_motif/tree/develop/assets/js)
+## [JS](https://github.com/thinkshout/thinkwp-starter-theme/tree/main/assets/js)
 _assets > JS_
 Project JavaScript
 
