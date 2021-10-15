@@ -45,4 +45,89 @@ body {
 These definitions will want to get enhanced and built out according to the project but will jump start the work.
 
 ### Button Styles
-Similar to typography in the `css/theme/buttons.scss` file you can define global styles for buttons on the site. Again, some basic definitions have been provided mostly via `@apply`ing generated tailwind rules. However, buttons in particualar will need to be built out according to the project designs. 
+Similar to typography in the `css/theme/buttons.scss` file you can define global styles for buttons on the site. Again, some basic definitions have been provided mostly via `@apply`ing generated tailwind rules. However, buttons in particualar will need to be built out according to the project designs.
+
+## No SCSS No Problem!
+Syntax is slightly different from SCSS to CSS. 
+
+### Variables
+#### Defining variables
+```
+SCSS
+$blue: #0000FF;
+```
+
+```
+CSS
+
+:root {
+   --blue: #0000FF;
+}
+```
+
+#### Using variables
+```
+SCSS
+color: $blue;
+```
+
+```
+CSS
+color: var(--blue);
+```
+
+## Media Queries
+
+```
+SCSS: defined and applied with a mixin
+
+@mixin mq($screen) {
+  @if ($screen == "md") {
+    @media (min-width: 769px) {
+      @content;
+    }
+  }
+}
+
+...
+
+@include mq(md) {
+  color: $blue;
+}
+```
+
+
+```
+CSS: defined and applied with custom css media queries
+
+@custom-media --bp-md (min-width: 769px);
+
+@media (--bp-md) {
+  color: $blue;
+}
+```
+
+### Nesting styles
+```
+SCSS
+.field-name {
+  .field-child {
+    color: $magenta;
+  }
+}
+```
+
+```
+CSS
+.field-name {
+  .field-child {
+    color: $magenta;
+  }
+}
+```
+
+## What about Mixins?
+Use a class instead. If styles need to be repeated, try adding a new utility, or using a reusable twig template.
+
+## What about Extends? 
+There are no extends.  
