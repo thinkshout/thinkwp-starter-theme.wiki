@@ -73,7 +73,7 @@ CSS:
 color: var(--blue);
 ```
 
-## Media Queries
+### Media Queries
 SCSS: defined and applied with a mixin
 ```scss
 @mixin mq($screen) {
