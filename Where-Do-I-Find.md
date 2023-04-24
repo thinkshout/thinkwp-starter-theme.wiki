@@ -21,7 +21,6 @@ Common defines atomic level elements for the site (buttons, typography, design e
 Common includes:
 - button-links.css
 - design-elements.css
-- typography.css
 
 Design elements might include a custom layout style, or component spacing that will be reused on the site, and involves combining a few base styles into one across break points. 
 
@@ -33,25 +32,17 @@ This applies padding `sm`, and at the `md` breakpoint applies medium padding.
   @apply p-sm md:p-md;
 }
 ```
-
-Here's a sample of what it could look like to define a typographic style. `@apply` is used to use tailwind classes.
-```css
-.h2 {
-  @apply font-semibold;
-  font-size: var(--font-size-3xl);
-  line-height: var(--line-height-taut);
-
-  @media (--bp-md) {
-    font-size: var(--font-size-4xl);
-  }
-
-  a,
-  a & {
-    @apply hover:underline focus:underline;
-  }
-}
+#### Typography
+Typography base styles are defined in `tokens/taiwind-typography.json` and are available as tailwind utility classes and via the `@apply` syntax.
+Here's a sample of what it could look like to use a typographic utility class:
+```html
+<div>
+  <h2 class="h3">A Descriptive Section Header</h2>
+  <p class="body">Some great text.</p>
+</div>
 ```
 
+**Note: `tailwind-typography.json` should be updated with your project specific type styles.**
 
 ### :bouquet: components
 Components are more complex design system elements, like a card or modal. They are used throughout the site, and are mostly built from utilities for layout and spacing, and primitives for typography and buttons. Any additional styles that are needed are added here. 
