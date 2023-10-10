@@ -1,4 +1,4 @@
-## Welcome to the Starter Theme wiki!
+## Welcome to the Wiki!
 
 This starter theme uses tokens, Style Dictionary, Tailwind and a style guide so you can spend more time ✨ coding the fun stuff :sparkles: and less time setting the foundation in place 🧱 . 
 
