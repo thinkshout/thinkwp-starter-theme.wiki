@@ -1,6 +1,6 @@
-## Welcome to the Wiki!
+## Welcome to the Theme Wiki!
 
-This starter theme uses tokens, Style Dictionary, Tailwind and a style guide so you can spend more time ✨ coding the fun stuff :sparkles: and less time setting the foundation in place 🧱 . 
+This starter theme uses tokens, Style Dictionary, Tailwind and a style guide so you can spend more time ✨ coding the fun stuff :sparkles: and less time setting the foundation in place 🧱 .
 
 There are a few things you need to know to get the most out of this theme:
 - 🏗️ Getting started with a project? Read the [Setup Guide](https://github.com/thinkshout/thinkwp-starter-theme/wiki/Setup).
