@@ -6,7 +6,7 @@ This page describes the process of adding color, typography, and spacing tokens 
 
 ### TL;DR
 
-Setup steps are below.
+Setup steps are [below](https://github.com/thinkshout/thinkwp-starter-theme/wiki/New-Project-Setup#setup-steps).
 
 ## The Figma File
 
