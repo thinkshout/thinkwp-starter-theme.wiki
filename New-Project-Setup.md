@@ -12,9 +12,10 @@ Setup steps are below.
 
 The Figma file has been set up to use variables and components in a way to make transposing them to the theme easy.
 
-**********Requirement:********** You will need access to the [[Local Variables Table](https://help.figma.com/hc/en-us/articles/15145852043927-Create-and-manage-variables)](https://help.figma.com/hc/en-us/articles/15145852043927-Create-and-manage-variables) in the file, if you don’t see the option in Design Mode in the Design tab of Figma speak to the designer on the project.
+**********Requirement:********** You will need access to the [Local Variables Table](https://help.figma.com/hc/en-us/articles/15145852043927-Create-and-manage-variables) in the file, if you don’t see the option in Design Mode in the Design tab of Figma speak to the designer on the project.
 
-![Screenshot 2023-10-27 at 2.02.34 PM.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/43b5e5aa-74a8-4525-b4b7-9da1c05feb9c/93c47b72-8aac-41c7-afb5-55d86152ab30/Screenshot_2023-10-27_at_2.02.34_PM.png)
+<img width="245" alt="Screenshot 2023-10-27 at 2 02 34 PM" src="https://github.com/thinkshout/thinkwp-starter-theme/assets/4700339/c43b4f9c-d6aa-4d44-87fd-c0ba905fe738">
+
 
 ### Color Tokens
 
@@ -23,9 +24,10 @@ On the Colors page of the Design System section in the project Figma File you’
 - Primary
 - Secondary
 
-To access the complete list of color values and mappings to the standardized terms open the [[Local Variables Table](https://help.figma.com/hc/en-us/articles/15145852043927-Create-and-manage-variables)](https://help.figma.com/hc/en-us/articles/15145852043927-Create-and-manage-variables) in Figma:
+To access the complete list of color values and mappings to the standardized terms open the [Local Variables Table](https://help.figma.com/hc/en-us/articles/15145852043927-Create-and-manage-variables) in Figma:
 
-![Screenshot 2023-10-27 at 2.45.58 PM.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/43b5e5aa-74a8-4525-b4b7-9da1c05feb9c/5564cafb-ff7d-402b-9736-42faf0c14204/Screenshot_2023-10-27_at_2.45.58_PM.png)
+<img width="1265" alt="Screenshot 2023-10-27 at 2 45 58 PM" src="https://github.com/thinkshout/thinkwp-starter-theme/assets/4700339/62cf47f1-5e38-45f1-a130-573b0013222d">
+
 
 Color tokens are separated into atomic values and contextual assignments (light background, dark backgrounds, etc.) of those values. The contextual assignments are mapped in the colors.css file in the theme (`assets/css/common/colors.css`) while the atomic values are assigned in the tokens JSON (`tokens/src/color.tokens.json`).
 
@@ -33,7 +35,7 @@ Color tokens are separated into atomic values and contextual assignments (light 
 
 Similar to colors Spacer values for the project are available in the Local Variables table under the Spacing section: 
 
-![Screenshot 2023-10-27 at 2.49.40 PM.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/43b5e5aa-74a8-4525-b4b7-9da1c05feb9c/17f6f212-07a0-44bf-b5e7-24c599c1c7ac/Screenshot_2023-10-27_at_2.49.40_PM.png)
+<img width="254" alt="Screenshot 2023-10-27 at 2 49 40 PM" src="https://github.com/thinkshout/thinkwp-starter-theme/assets/4700339/4d777b33-9c20-488c-b744-c66de36aea03">
 
 These values map to token names defined in the spacer tokens json file (`tokens/src/spacer.tokens.json`).
 
