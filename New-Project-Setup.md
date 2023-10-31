@@ -130,9 +130,11 @@ These values are universal and shouldn’t change project to project, their valu
 3. Using the the middle portion of the update the type face tokens in the typography src file (`tokens/src/typography.tokens.json`).
 4. Using the right portion of the page (the Type Scale table) transpose the desktop and mobile values to the tailwind-typography.json file (`tokens/tailwind-typography.json`) using CSS variables where possible from the `assets/css/base/_generated-variables.css` file.  Note: you will essentially be writing a CSS rule using JSON format with values from the table. *e.g. An h1 table entry with the following values would result in the following JSON in the file.*
     
-    ![Screenshot 2023-10-30 at 10.40.00 AM.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/43b5e5aa-74a8-4525-b4b7-9da1c05feb9c/1732312e-9c7f-4a87-8ffb-bb07e9531575/Screenshot_2023-10-30_at_10.40.00_AM.png)
     
-    ![Screenshot 2023-10-30 at 10.40.10 AM.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/43b5e5aa-74a8-4525-b4b7-9da1c05feb9c/8b626fe2-fbb3-4698-b3a3-0ecb8e30f572/Screenshot_2023-10-30_at_10.40.10_AM.png)
+<img width="664" alt="Screenshot 2023-10-30 at 10 40 00 AM" src="https://github.com/thinkshout/thinkwp-starter-theme/assets/4700339/e3df3a4a-50d7-4348-99c4-0e9fb539e171">
+
+<img width="671" alt="Screenshot 2023-10-30 at 10 40 10 AM" src="https://github.com/thinkshout/thinkwp-starter-theme/assets/4700339/f0027716-96d4-4bf1-812d-63efa23aaebf">
+
     
     ```json
         ".h1": {
