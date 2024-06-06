@@ -4,11 +4,8 @@
 Getting started you will need to install theme dependencies with [nvm](https://github.com/nvm-sh/nvm#installing-and-updating), [npm](https://docs.npmjs.com/), and [composer](https://getcomposer.org/).
 
 1. Navigate to the theme directory in your project folder.
-2. Run `composer require timber/timber` to install Timber in the site, if prompted use the existing `composer.json` file in the project root directory. For more information on using Twig in WordPress see our [wiki article](https://github.com/thinkshout/thinkwp-starter-theme/wiki/TWIG-In-WordPress)
-3. If using custom Gutenberg blocks with ACF run `composer require palmiak/timber-acf-wp-blocks` and add the following line to the constructor of the theme class in [class-theme.php](https://github.com/thinkshout/thinkwp-starter-theme/blob/main/lib/class-theme.php).
-```php
-new Timber_Acf_Wp_Blocks(); // Register blocks in views/blocks with ACF.
-```
+2. Run `composer scaffold` to pull the Base Build assets from the [TS Base Assets](https://github.com/thinkshout/base-assets/tree/develop) repository.
+3. Run `composer install` to install Timber, Twig, and other dependencies in the theme.
 4. Run `nvm use` to ensure you're using the correct version [Node](https://nodejs.org/en/) (you might have to run `nvm install 16` to get this to run).
 5. Run `npm i` to install packages front-end dependencies and compile the initial set of tokens.
 
