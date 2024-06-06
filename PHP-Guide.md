@@ -27,3 +27,9 @@ All template files live in the top level of the theme. The structure and naming 
 
 ### Custom Page Templates
 If you need to create a [page template](https://developer.wordpress.org/themes/template-files-section/page-template-files/) for the project you can do so in the `templates` directory following along with timber rendering conventions.
+
+Custom Post Types
+If you need [custom post types](https://developer.wordpress.org/reference/functions/register_post_type/) in the theme there's a library in the theme's composer dependencies called [Post Types](https://posttypes.jjgrainger.co.uk/) that can be implemented in the `register_post_types` [function](https://github.com/thinkshout/thinkwp-starter-theme/blob/6bf78721e6e98362b6801bc12de178ef31808789/lib/class-theme.php#L82) to do so.
+
+Custom Taxonomies
+Similar to [custom post types](https://github.com/thinkshout/thinkwp-starter-theme/wiki/PHP-Guide/_edit#custom-post-types) if you need [custom taxonomies](https://developer.wordpress.org/reference/functions/register_taxonomy/) the [Post Types library](https://posttypes.jjgrainger.co.uk/) has functionality to implement them. Custom taxonomies can be added to the `register_taxonomies` function similar to Custom Post Types.
