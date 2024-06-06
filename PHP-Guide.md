@@ -27,27 +27,3 @@ All template files live in the top level of the theme. The structure and naming 
 
 ### Custom Page Templates
 If you need to create a [page template](https://developer.wordpress.org/themes/template-files-section/page-template-files/) for the project you can do so in the `templates` directory following along with timber rendering conventions.
-
-### Custom Post Types
-If you need [custom post types](https://developer.wordpress.org/reference/functions/register_post_type/) in the theme there's a [built in helper class](https://github.com/thinkshout/thinkwp-starter-theme/blob/main/lib/helpers/class-custom-post-type.php) and [theme function](https://github.com/thinkshout/thinkwp-starter-theme/blob/6bf78721e6e98362b6801bc12de178ef31808789/lib/class-theme.php#L82) to do so.
-
-To add a custom post type to the theme you add an instantiation of the `Custom_Post_Type` class to the functions `theme_name_post_types` array:
-```php
-$theme_name_post_types = [
-   'articles' => new Custom_Post_Type( 'Resource', 'Resources', 'dashicons-media-document', 6, true, [ 'post_tag' ], [ 'title' ] ),
-];
-```
-
-The `foreach` below the array in the function will instantiate the post type using the `add_to_wp` method.
-
-### Custom Taxonomies
-Similar to [custom post types](https://github.com/thinkshout/thinkwp-starter-theme/wiki/PHP-Guide/_edit#custom-post-types) if you need [custom taxonomies](https://developer.wordpress.org/reference/functions/register_taxonomy/) there's helper code baked into the theme to get you started.
-
-To add a custom taxonomy simply instantiate the `Custom_Taxonomy` class in the `$theme_name_taxonomies` array in the theme method:
-```php
-$theme_name_taxonomies = [
-   'varieties' => new Custom_Taxonomy( 'Variety', 'Varieties', false, true, [ 'resource' ] ),
-];
-```
-
-Again, a the `foreach` below the array in the function will instantiate the taxonomy using the `add_to_wp` method.
